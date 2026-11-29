@@ -50,7 +50,11 @@
       "description": "Auto merge non-major updates",
       "matchUpdateTypes": [
         "minor",
-        "patch"
+        "patch",
+        "pin",
+        "pinDigest",
+        "digest",
+        "lockFileMaintenance"
       ],
       "automerge": true,
       "automergeType": "pr"
